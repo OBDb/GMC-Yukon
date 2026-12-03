@@ -1,0 +1,8 @@
+command_id: DA11.2AF111.2230A9|fc=1,c=14
+test_cases:
+- expected_values:
+    YUKON_DPF_EGT_3: 127.1
+  response: 142AF111056230A90687
+- expected_values:
+    YUKON_DPF_EGT_3: 136.5
+  response: 142AF111056230A906E5

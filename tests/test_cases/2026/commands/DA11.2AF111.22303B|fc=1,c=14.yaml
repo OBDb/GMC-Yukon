@@ -1,0 +1,26 @@
+command_id: DA11.2AF111.22303B|fc=1,c=14
+test_cases:
+- expected_values:
+    YUKON_DPF_EGT_2: 151.5
+  response: 142AF1110562303B077B
+- expected_values:
+    YUKON_DPF_EGT_2: 151.8
+  response: 142AF1110562303B077E
+- expected_values:
+    YUKON_DPF_EGT_2: 152.5
+  response: 142AF1110562303B0785
+- expected_values:
+    YUKON_DPF_EGT_2: 152.8
+  response: 142AF1110562303B0788
+- expected_values:
+    YUKON_DPF_EGT_2: 153.1
+  response: 142AF1110562303B078B
+- expected_values:
+    YUKON_DPF_EGT_2: 153.5
+  response: 142AF1110562303B078F
+- expected_values:
+    YUKON_DPF_EGT_2: 153.8
+  response: 142AF1110562303B0792
+- expected_values:
+    YUKON_DPF_EGT_2: 154.1
+  response: 142AF1110562303B0795
