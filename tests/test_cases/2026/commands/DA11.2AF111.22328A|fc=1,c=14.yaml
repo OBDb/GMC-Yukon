@@ -4,11 +4,11 @@ test_cases:
     YUKON_BP_DES: 101.07
   response: 142AF1110562328A277B
 - expected_values:
+    YUKON_BP_DES: 102.23
+  response: 142AF1110562328A27EF
+- expected_values:
     YUKON_BP_DES: 102.45
   response: 142AF1110562328A2805
-- expected_values:
-    YUKON_BP_DES: 104.74
-  response: 142AF1110562328A28EA
 - expected_values:
     YUKON_BP_DES: 119.04
   response: 142AF1110562328A2E80

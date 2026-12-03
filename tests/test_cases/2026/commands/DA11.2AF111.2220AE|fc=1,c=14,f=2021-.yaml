@@ -4,8 +4,8 @@ test_cases:
     YUKON_FUEL_INJ_CYL_3: 0
   response: 142AF111056220AE0000
 - expected_values:
-    YUKON_FUEL_INJ_CYL_3: 0.1635
-  response: 142AF111056220AE0663
+    YUKON_FUEL_INJ_CYL_3: 0.1606
+  response: 142AF111056220AE0646
 - expected_values:
     YUKON_FUEL_INJ_CYL_3: 0.174
   response: 142AF111056220AE06CC

@@ -4,11 +4,11 @@ test_cases:
     YUKON_DPF_EGT_2: 151.5
   response: 142AF1110562303B077B
 - expected_values:
-    YUKON_DPF_EGT_2: 154.1
-  response: 142AF1110562303B0795
-- expected_values:
     YUKON_DPF_EGT_2: 269.1
   response: 142AF1110562303B0C13
 - expected_values:
     YUKON_DPF_EGT_2: 300.8
   response: 142AF1110562303B0D50
+- expected_values:
+    YUKON_DPF_EGT_2: 313.5
+  response: 142AF1110562303B0DCF
