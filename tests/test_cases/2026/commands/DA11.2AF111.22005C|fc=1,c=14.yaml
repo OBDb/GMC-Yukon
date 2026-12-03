@@ -4,26 +4,5 @@ test_cases:
     YUKON_EOT: 25
   response: 142AF1110462005C41
 - expected_values:
-    YUKON_EOT: 26
-  response: 142AF1110462005C42
-- expected_values:
-    YUKON_EOT: 27
-  response: 142AF1110462005C43
-- expected_values:
-    YUKON_EOT: 28
-  response: 142AF1110462005C44
-- expected_values:
-    YUKON_EOT: 29
-  response: 142AF1110462005C45
-- expected_values:
-    YUKON_EOT: 30
-  response: 142AF1110462005C46
-- expected_values:
-    YUKON_EOT: 31
-  response: 142AF1110462005C47
-- expected_values:
-    YUKON_EOT: 32
-  response: 142AF1110462005C48
-- expected_values:
-    YUKON_EOT: 33
-  response: 142AF1110462005C49
+    YUKON_EOT: 63
+  response: 142AF1110462005C67
