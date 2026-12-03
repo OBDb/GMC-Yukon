@@ -4,8 +4,8 @@ test_cases:
     YUKON_DPF_PRES: 0
   response: 142AF111056234D80000
 - expected_values:
-    YUKON_DPF_PRES: 2.13
-  response: 142AF111056234D800D5
+    YUKON_DPF_PRES: 2.43
+  response: 142AF111056234D800F3
 - expected_values:
     YUKON_DPF_PRES: 7.83
   response: 142AF111056234D8030F

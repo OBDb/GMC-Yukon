@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     YUKON_FUEL_T: 29.5
   response: 142AF111046232183B
+- expected_values:
+    YUKON_FUEL_T: 30
+  response: 142AF111046232183C

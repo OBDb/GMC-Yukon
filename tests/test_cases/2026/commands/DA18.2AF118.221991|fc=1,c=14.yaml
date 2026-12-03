@@ -7,5 +7,5 @@ test_cases:
     YUKON_TC_SLIP_VSS: 799.625
   response: 142AF1180562199118FD
 - expected_values:
-    YUKON_TC_SLIP_VSS: 800.375
-  response: 142AF118056219911903
+    YUKON_TC_SLIP_VSS: -7.375
+  response: 142AF11805621991FFC5
