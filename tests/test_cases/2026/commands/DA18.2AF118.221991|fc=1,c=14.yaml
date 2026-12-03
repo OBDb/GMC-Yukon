@@ -1,0 +1,8 @@
+command_id: DA18.2AF118.221991|fc=1,c=14
+test_cases:
+- expected_values:
+    YUKON_TC_SLIP_VSS: 35.5
+  response: 142AF11805621991011C
+- expected_values:
+    YUKON_TC_SLIP_VSS: 48.5
+  response: 142AF118056219910184

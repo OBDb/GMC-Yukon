@@ -1,0 +1,32 @@
+command_id: DA11.2AF111.2234D9|fc=1,c=14
+test_cases:
+- expected_values:
+    YUKON_DPF_CORRECTED_PRES: 3.75
+  response: 142AF111056234D90177
+- expected_values:
+    YUKON_DPF_CORRECTED_PRES: 3.81
+  response: 142AF111056234D9017D
+- expected_values:
+    YUKON_DPF_CORRECTED_PRES: 3.83
+  response: 142AF111056234D9017F
+- expected_values:
+    YUKON_DPF_CORRECTED_PRES: 3.86
+  response: 142AF111056234D90182
+- expected_values:
+    YUKON_DPF_CORRECTED_PRES: 3.89
+  response: 142AF111056234D90185
+- expected_values:
+    YUKON_DPF_CORRECTED_PRES: 3.92
+  response: 142AF111056234D90188
+- expected_values:
+    YUKON_DPF_CORRECTED_PRES: 3.94
+  response: 142AF111056234D9018A
+- expected_values:
+    YUKON_DPF_CORRECTED_PRES: 3.97
+  response: 142AF111056234D9018D
+- expected_values:
+    YUKON_DPF_CORRECTED_PRES: 4
+  response: 142AF111056234D90190
+- expected_values:
+    YUKON_DPF_CORRECTED_PRES: 4.08
+  response: 142AF111056234D90198

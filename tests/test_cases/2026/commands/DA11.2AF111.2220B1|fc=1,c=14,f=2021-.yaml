@@ -1,0 +1,26 @@
+command_id: DA11.2AF111.2220B1|fc=1,c=14,f=2021-
+test_cases:
+- expected_values:
+    YUKON_FUEL_INJ_CYL_6: 0.1637
+  response: 142AF111056220B10665
+- expected_values:
+    YUKON_FUEL_INJ_CYL_6: 0.164
+  response: 142AF111056220B10668
+- expected_values:
+    YUKON_FUEL_INJ_CYL_6: 0.1641
+  response: 142AF111056220B10669
+- expected_values:
+    YUKON_FUEL_INJ_CYL_6: 0.1643
+  response: 142AF111056220B1066B
+- expected_values:
+    YUKON_FUEL_INJ_CYL_6: 0.1645
+  response: 142AF111056220B1066D
+- expected_values:
+    YUKON_FUEL_INJ_CYL_6: 0.1647
+  response: 142AF111056220B1066F
+- expected_values:
+    YUKON_FUEL_INJ_CYL_6: 0.165
+  response: 142AF111056220B10672
+- expected_values:
+    YUKON_FUEL_INJ_CYL_6: 0.1654
+  response: 142AF111056220B10676

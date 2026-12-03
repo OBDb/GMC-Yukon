@@ -1,0 +1,17 @@
+command_id: DA18.2AF118.221940|fc=1,c=14
+test_cases:
+- expected_values:
+    YUKON_TFT: 21
+  response: 142AF118046219403D
+- expected_values:
+    YUKON_TFT: 22
+  response: 142AF118046219403E
+- expected_values:
+    YUKON_TFT: 23
+  response: 142AF118046219403F
+- expected_values:
+    YUKON_TFT: 24
+  response: 142AF1180462194040
+- expected_values:
+    YUKON_TFT: 25
+  response: 142AF1180462194041

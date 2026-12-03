@@ -1,0 +1,8 @@
+command_id: DA11.2AF111.22009D|fc=1,c=14
+test_cases:
+- expected_values:
+    YUKON_TOTAL_FUEL_CONSUMPTION_RATE: 0.44
+  response: 142AF1110762009D00160016
+- expected_values:
+    YUKON_TOTAL_FUEL_CONSUMPTION_RATE: 0.46
+  response: 142AF1110762009D00170017

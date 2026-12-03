@@ -1,0 +1,17 @@
+command_id: DA18.2AF118.22295A|fc=1,c=14
+test_cases:
+- expected_values:
+    YUKON_TF_T_FLTED: 20
+  response: 142AF1180462295A3C
+- expected_values:
+    YUKON_TF_T_FLTED: 21
+  response: 142AF1180462295A3D
+- expected_values:
+    YUKON_TF_T_FLTED: 22
+  response: 142AF1180462295A3E
+- expected_values:
+    YUKON_TF_T_FLTED: 23
+  response: 142AF1180462295A3F
+- expected_values:
+    YUKON_TF_T_FLTED: 24
+  response: 142AF1180462295A40
