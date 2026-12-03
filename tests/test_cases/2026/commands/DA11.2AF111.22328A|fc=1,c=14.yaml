@@ -1,8 +1,14 @@
 command_id: DA11.2AF111.22328A|fc=1,c=14
 test_cases:
 - expected_values:
-    YUKON_BP_DES: 104.21
-  response: 142AF1110562328A28B5
+    YUKON_BP_DES: 101.07
+  response: 142AF1110562328A277B
+- expected_values:
+    YUKON_BP_DES: 102.45
+  response: 142AF1110562328A2805
 - expected_values:
     YUKON_BP_DES: 104.74
   response: 142AF1110562328A28EA
+- expected_values:
+    YUKON_BP_DES: 119.04
+  response: 142AF1110562328A2E80

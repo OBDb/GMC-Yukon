@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     YUKON_DPF_DIST_SINCE_LAST_REGEN: 363
   response: 142AF11105623039016B
+- expected_values:
+    YUKON_DPF_DIST_SINCE_LAST_REGEN: 365
+  response: 142AF11105623039016D
+- expected_values:
+    YUKON_DPF_DIST_SINCE_LAST_REGEN: 366
+  response: 142AF11105623039016E

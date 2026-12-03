@@ -4,26 +4,11 @@ test_cases:
     YUKON_DPF_EGT_1: 152.8
   response: 142AF1110562303A0788
 - expected_values:
-    YUKON_DPF_EGT_1: 153.1
-  response: 142AF1110562303A078B
+    YUKON_DPF_EGT_1: 215.5
+  response: 142AF1110562303A09FB
 - expected_values:
-    YUKON_DPF_EGT_1: 153.5
-  response: 142AF1110562303A078F
+    YUKON_DPF_EGT_1: 219.5
+  response: 142AF1110562303A0A23
 - expected_values:
-    YUKON_DPF_EGT_1: 153.8
-  response: 142AF1110562303A0792
-- expected_values:
-    YUKON_DPF_EGT_1: 154.1
-  response: 142AF1110562303A0795
-- expected_values:
-    YUKON_DPF_EGT_1: 154.5
-  response: 142AF1110562303A0799
-- expected_values:
-    YUKON_DPF_EGT_1: 155.1
-  response: 142AF1110562303A079F
-- expected_values:
-    YUKON_DPF_EGT_1: 155.5
-  response: 142AF1110562303A07A3
-- expected_values:
-    YUKON_DPF_EGT_1: 155.8
-  response: 142AF1110562303A07A6
+    YUKON_DPF_EGT_1: 271.8
+  response: 142AF1110562303A0C2E

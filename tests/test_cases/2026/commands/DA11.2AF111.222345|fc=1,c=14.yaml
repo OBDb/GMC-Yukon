@@ -1,6 +1,9 @@
 command_id: DA11.2AF111.222345|fc=1,c=14
 test_cases:
 - expected_values:
+    YUKON_EOP_ACT: 0
+  response: 142AF1110462234500
+- expected_values:
     YUKON_EOP_ACT: 132
   response: 142AF1110462234521
 - expected_values:
@@ -9,3 +12,6 @@ test_cases:
 - expected_values:
     YUKON_EOP_ACT: 140
   response: 142AF1110462234523
+- expected_values:
+    YUKON_EOP_ACT: 208
+  response: 142AF1110462234534
