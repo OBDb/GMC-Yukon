@@ -4,5 +4,5 @@ test_cases:
     YUKON_TFT: 12
   response: 142AF1180462194034
 - expected_values:
-    YUKON_TFT: 55
-  response: 142AF118046219405F
+    YUKON_TFT: 94
+  response: 142AF1180462194086

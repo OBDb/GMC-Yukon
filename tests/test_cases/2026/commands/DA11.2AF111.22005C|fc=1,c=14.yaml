@@ -4,5 +4,5 @@ test_cases:
     YUKON_EOT: 11
   response: 142AF1110462005C33
 - expected_values:
-    YUKON_EOT: 63
-  response: 142AF1110462005C67
+    YUKON_EOT: 112
+  response: 142AF1110462005C98
