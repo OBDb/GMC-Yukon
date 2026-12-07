@@ -1,8 +1,8 @@
 command_id: DA11.2AF111.22005C|fc=1,c=14
 test_cases:
 - expected_values:
-    YUKON_EOT: 11
-  response: 142AF1110462005C33
+    YUKON_EOT: 7
+  response: 142AF1110462005C2F
 - expected_values:
     YUKON_EOT: 112
   response: 142AF1110462005C98
