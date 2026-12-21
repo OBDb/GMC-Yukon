@@ -4,8 +4,8 @@ test_cases:
     YUKON_BP_ACT: 0
   response: 142AF111056220E30000
 - expected_values:
-    YUKON_BP_ACT: 9.86
-  response: 142AF111056220E303DA
+    YUKON_BP_ACT: 20.34
+  response: 142AF111056220E307F2
 - expected_values:
-    YUKON_BP_ACT: 13.78
-  response: 142AF111056220E30562
+    YUKON_BP_ACT: 138.84
+  response: 142AF111056220E3363C
