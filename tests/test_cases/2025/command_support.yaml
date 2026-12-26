@@ -370,4 +370,5 @@ unsupported_commands_by_ecu:
   "DB33":
   - DB33.010C:RPM
   - DB33.010D:VSS
+  - DB33.010F:IAT
   - DB33.0143:LOAD_ABS
