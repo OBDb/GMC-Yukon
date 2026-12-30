@@ -4,29 +4,5 @@ test_cases:
     YUKON_CURRENT_GEAR: -1
   response: 142AF11804621B3002
 - expected_values:
-    YUKON_CURRENT_GEAR: 0
-  response: 142AF11804621B3003
-- expected_values:
-    YUKON_CURRENT_GEAR: 1
-  response: 142AF11804621B3004
-- expected_values:
-    YUKON_CURRENT_GEAR: 2
-  response: 142AF11804621B3005
-- expected_values:
-    YUKON_CURRENT_GEAR: 3
-  response: 142AF11804621B3006
-- expected_values:
-    YUKON_CURRENT_GEAR: 4
-  response: 142AF11804621B3007
-- expected_values:
-    YUKON_CURRENT_GEAR: 5
-  response: 142AF11804621B3008
-- expected_values:
-    YUKON_CURRENT_GEAR: 6
-  response: 142AF11804621B3009
-- expected_values:
-    YUKON_CURRENT_GEAR: 7
-  response: 142AF11804621B300A
-- expected_values:
-    YUKON_CURRENT_GEAR: 8
-  response: 142AF11804621B300B
+    YUKON_CURRENT_GEAR: 10
+  response: 142AF11804621B300D

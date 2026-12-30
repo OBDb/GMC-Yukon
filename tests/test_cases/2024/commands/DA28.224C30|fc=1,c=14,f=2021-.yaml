@@ -4,8 +4,8 @@ test_cases:
     YUKON_LNG_G: 0
   response: 142AF12805624C300000
 - expected_values:
-    YUKON_LNG_G: -0.19114
-  response: 142AF12805624C30FF88
+    YUKON_LNG_G: -0.19751
+  response: 142AF12805624C30FF84
 - expected_values:
     YUKON_LNG_G: -0.00637
   response: 142AF12805624C30FFFC
